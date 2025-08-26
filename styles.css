@@ -1,0 +1,10 @@
+h1{
+    text-align: center;
+}
+
+.board_container{
+    display: flex;
+}
+.board1,.board2{
+    width: 50%;
+}
